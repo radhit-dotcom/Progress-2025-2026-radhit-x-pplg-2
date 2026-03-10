@@ -1,0 +1,13 @@
+---
+konversi Suhu
+---
+X per Lima
+Celcius = 10
+Farenheit = 50
+Kelvin = 
+Reamur = 
+---
+Rumus
+C -> F = (C * 9/5) + 32
+C -> K = C + 273.15
+C -> R = (4/5) * C
